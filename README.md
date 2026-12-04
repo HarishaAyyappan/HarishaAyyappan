@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I’m Harisha A</h1>
 
 <p align="center">
-🎓 B.Tech IT (3rd Year) | Red Hat Certified (RHCSA & DO188) <br>
+🎓 B.Tech IT | Red Hat Certified (RHCSA & DO188) <br>
 💻 Aspiring DevOps & Cloud Engineer | 🐧 Linux & Automation Enthusiast <br>
 ✨ Passionate about building scalable IT solutions with Cloud-Native technologies
 </p>
@@ -27,9 +27,6 @@
 ## 📂 Featured Projects
 ### 🔄 [Bash Backup Automation](https://github.com/HarishaAyyappan/Bash-backup-automation)
 _Automated file and database backups on RHEL 9.6 using Bash scripts and cron jobs._
-
-### ☁️ Kubernetes Practice (Coming Soon)
-_A repository of my Kubernetes YAML files and mini deployments._
 
 ---
 
